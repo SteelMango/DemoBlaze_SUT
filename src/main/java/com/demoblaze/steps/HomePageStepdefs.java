@@ -1,16 +1,13 @@
 package com.demoblaze.steps;
 
 import com.demoblaze.utils.ConfigReader;
-import io.cucumber.java.PendingException;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Wait;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -25,7 +22,6 @@ public class HomePageStepdefs {
     private final ConfigReader config = new ConfigReader();
     private WebDriver driver = new ChromeDriver();
     private Wait<WebDriver> wait = new WebDriverWait(driver, Duration.ofSeconds(2));
-
     private void waits(int seconds) {
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(seconds));
     }
@@ -55,13 +51,11 @@ public class HomePageStepdefs {
 
         assertEquals("Product added", text);
         alert.accept();
-
     }
 
     @And("If I go to cart")
     public void ifIGoToCart() {
         driver.findElement(By.id("cartur")).click();
-
     }
 
     @Then("I should see the Samsung in the cart")
