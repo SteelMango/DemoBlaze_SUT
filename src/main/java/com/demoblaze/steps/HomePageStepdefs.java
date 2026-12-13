@@ -60,13 +60,12 @@ public class HomePageStepdefs {
 
     @And("If I go to cart")
     public void ifIGoToCart() {
-        // Write code here that turns the phrase above into concrete actions
-        throw new PendingException();
+        driver.findElement(By.id("cartur")).click();
+
     }
 
     @Then("I should see the Samsung in the cart")
     public void iShouldSeeTheSamsungInTheCart() {
-        // Write code here that turns the phrase above into concrete actions
-        throw new PendingException();
+        driver.findElement(By.xpath("//td[text()='Samsung galaxy s6']")).click();
     }
 }
