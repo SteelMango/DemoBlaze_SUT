@@ -1,6 +1,15 @@
-package demoblaze.steps.HomePage;
+package com.demoblaze.steps.homepage;
+
+import io.cucumber.java.Before;
 
 public class HomePageStepdefs {
+    @Before
+    public static void before() {
+        // Set to the Homepage url
+
+    }
+
+
     @io.cucumber.java.en.Given("I am on the DemoBlaze home page")
     public void iAmOnTheDemoBlazeHomePage() {
         // Write code here that turns the phrase above into concrete actions

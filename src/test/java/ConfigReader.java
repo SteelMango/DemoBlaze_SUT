@@ -4,7 +4,7 @@ import java.io.InputStream;
 import java.util.Properties;
 
 public class ConfigReader {
-    public String getUrl() {
+    public String getBASEURL() {
         Properties prop = new Properties();
 
         try (InputStream in = ConfigReader.class.getClassLoader()
@@ -14,7 +14,7 @@ public class ConfigReader {
             throw new RuntimeException("Could not load config.properties", e);
         }
 
-        return prop.getProperty("URL");
+        return prop.getProperty("BASEURL");
     }
 
 
