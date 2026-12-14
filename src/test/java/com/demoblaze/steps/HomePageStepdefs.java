@@ -20,6 +20,8 @@ import java.time.Duration;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 // TODO: Refactor code so it works with PAGES file
+// Problem with the waits is if the request is too slow it will be rejected
+// Need to wait for an element to show up rather than wait x seconds
 public class HomePageStepdefs {
     private final ConfigReader config = new ConfigReader();
     private WebDriver driver = new ChromeDriver();
